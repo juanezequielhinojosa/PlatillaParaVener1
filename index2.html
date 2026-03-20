@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Alejandro Valenzuela | Abogado Profesional</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="src/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <a href="#" class="logo">VALENZUELA & ASOC.</a>
+            <div class="nav-links">
+                <a href="#inicio" class="nav-link" data-i18n="nav-home">Inicio</a>
+                <a href="#servicios" class="nav-link" data-i18n="nav-services">Servicios</a>
+                <a href="#historia" class="nav-link" data-i18n="nav-history">Historia</a>
+                <a href="#contacto" class="nav-link" data-i18n="nav-contact">Contacto</a>
+
+                <button id="lang-toggle" class="lang-btn">EN</button>
+            </div>
+            <button class="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero">
+            <div class="hero-slider">
+                <div class="slide active" style="background-image: url('assets/images/B1.avif')">
+                </div>
+                <div class="slide" style="background-image: url('assets/images/B2.jpg')">
+                </div>
+                <div class="slide" style="background-image: url('assets/images/B3.avif')">
+                </div>
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title" data-i18n="hero-title">Defensa legal con resultados concretos.</h1>
+                    <p class="hero-description" data-i18n="hero-desc">Más de 20 años resolviendo casos complejos con
+                        estrategia, claridad y
+                        compromiso total con nuestros clientes.</p>
+                    <a href="#contacto" class="btn" data-i18n="hero-btn">Solicitar Consulta</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="servicios" class="services">
+            <div class="container">
+                <div class="section-header">
+                    <span class="meta-label" data-i18n="services-meta">Servicios</span>
+                    <h2 data-i18n="services-title">Nuestros servicios</h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="assets/images/S1.avif" alt="Sucesiones" referrerpolicy="no-referrer">
+                        </div>
+                        <div class="service-info">
+                            <div class="service-number">01/</div>
+                            <h3 data-i18n="service-1-title">Resolución de sucesiones complejas</h3>
+                            <p data-i18n="service-1-desc">Intervención especializada en procesos sucesorios dentro de
+                                Capital y Provincia, con
+                                conocimiento local y experiencia comprobada.</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="assets/images/S2.avif" alt="Asesoramiento" referrerpolicy="no-referrer">
+                        </div>
+                        <div class="service-info">
+                            <div class="service-number">02/</div>
+                            <h3 data-i18n="service-2-title">Estrategia legal personalizada</h3>
+                            <p data-i18n="service-2-desc">Análisis del caso y definición de una estrategia clara,
+                                contemplando la situación
+                                familiar y legal desde el inicio.</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="assets/images/S3.avif" alt="Gestión documental" referrerpolicy="no-referrer">
+                        </div>
+                        <div class="service-info">
+                            <div class="service-number">03/</div>
+                            <h3 data-i18n="service-3-title">Gestión integral de documentación</h3>
+                            <p data-i18n="service-3-desc">Recopilación y tramitación de toda la documentación necesaria,
+                                gestionada de forma
+                                directa y sin intermediarios.</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="assets/images/S4.avif" alt="Seguimiento" referrerpolicy="no-referrer">
+                        </div>
+                        <div class="service-info">
+                            <div class="service-number">04/</div>
+                            <h3 data-i18n="service-4-title">Seguimiento y representación profesional</h3>
+                            <p data-i18n="service-4-desc">Control del expediente en cada etapa, con información clara y
+                                contacto continuo durante
+                                todo el proceso.</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="assets/images/S5.avif" alt="Sucesiones con inmuebles"
+                                referrerpolicy="no-referrer">
+                        </div>
+                        <div class="service-info">
+                            <div class="service-number">05/</div>
+                            <h3 data-i18n="service-5-title">Sucesiones con inmuebles</h3>
+                            <p data-i18n="service-5-desc">Orden y regularización de bienes, con preparación adecuada
+                                para una eventual venta.</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="assets/images/S6.avif" alt="Atención a inmobiliarias"
+                                referrerpolicy="no-referrer">
+                        </div>
+                        <div class="service-info">
+                            <div class="service-number">06/</div>
+                            <h3 data-i18n="service-6-title">Atención a inmobiliarias</h3>
+                            <p data-i18n="service-6-desc">Canal de derivación y soporte legal para inmobiliarias en
+                                casos sucesorios complejos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- History Section -->
+        <section id="historia" class="history">
+            <div class="container">
+                <div class="section-header">
+                    <span class="meta-label" data-i18n="history-meta">Historia</span>
+                    <h2 data-i18n="history-title">Nuestra Trayectoria</h2>
+                </div>
+                <div class="history-grid">
+                    <div class="history-portrait">
+                        <img src="assets/images/H1.avif" alt="Dr. Alejandro Valenzuela" referrerpolicy="no-referrer">
+                    </div>
+                    <div class="history-text">
+                        <p data-i18n="history-p1">Fundado por el Dr. Alejandro Valenzuela, nuestro estudio jurídico se
+                            dedica desde hace más de
+                            20 años a brindar
+                            soluciones legales claras, efectivas y adaptadas a cada caso.</p>
+                        <p data-i18n="history-p2">Nos especializamos en conflictos civiles, penales y corporativos,
+                            desarrollando estrategias
+                            jurídicas sólidas con un
+                            enfoque cercano, profesional y orientado a resultados.</p>
+                        <p data-i18n="history-p3">Entendemos que cada situación legal implica decisiones importantes.
+                            Por eso, acompañamos a
+                            nuestros clientes con
+                            seriedad, confidencialidad y un compromiso real en cada etapa del proceso.</p>
+                    </div>
+                </div>
+                <div class="history-cards">
+                    <div class="info-card">
+                        <div class="card-icon"><i data-lucide="calendar"></i></div>
+                        <div class="card-content">
+                            <h3 data-i18n="card-1-title">Ejercicio profesional</h3>
+                            <p data-i18n="card-1-desc">Desde 1992</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="card-icon"><i data-lucide="award"></i></div>
+                        <div class="card-content">
+                            <h3 data-i18n="card-2-title">Área de expertise</h3>
+                            <p data-i18n="card-2-desc">Derechos Sucesorios<br>Derechos Reales</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="card-icon"><i data-lucide="map-pin"></i></div>
+                        <div class="card-content">
+                            <h3 data-i18n="card-3-title">Ubicación</h3>
+                            <p data-i18n="card-3-desc">CABA y Provincia de Buenos Aires</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="card-icon"><i data-lucide="user"></i></div>
+                        <div class="card-content">
+                            <h3 data-i18n="card-4-title">Perfil profesional</h3>
+                            <p data-i18n="card-4-desc">
+                                Abogado •<br>
+                                Martillero, Corredor Público y Corredor Inmobiliario •
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contacto" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="meta-label" data-i18n="contact-meta">Contacto</span>
+                    <h2 data-i18n="contact-title">Hablemos de tu caso</h2>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Info Side -->
+                    <div class="contact-info-side">
+                        <div class="contact-method">
+                            <span class="method-label" data-i18n="contact-loc-label">Ubicación</span>
+                            <div class="method-value" data-i18n="contact-loc-val">Av. Libertador 1234, Piso 10, Oficina
+                                B<br>CABA, Argentina</div>
+                        </div>
+
+                        <div class="contact-method">
+                            <span class="method-label" data-i18n="contact-phone-label">Teléfono</span>
+                            <div class="method-value"><a href="tel:+541145678900">+54 11 4567-8900</a></div>
+                        </div>
+
+                        <div class="contact-method">
+                            <span class="method-label" data-i18n="contact-email-label">Email</span>
+                            <div class="method-value">
+                                <a href="mailto:consultas@valenzuela-asoc.com">
+                                    consultas@valenzuela-asoc.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <span class="method-label" data-i18n="contact-hours-label">Horarios</span>
+                            <div class="method-value" data-i18n="contact-hours-val">
+                                Lunes a Viernes: 09:00 - 18:00
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Form Side -->
+                    <div class="contact-form-side">
+                        <h3 data-i18n="form-title">Envíenos un mensaje</h3>
+                        <form id="lawyer-contact-form" class="modern-form"
+                            action="https://formsubmit.co/juanezequielhinojosa@gmail.com" method="POST">
+
+                            <!-- Anti spam -->
+                            <input type="hidden" name="_captcha" value="false">
+
+                            <!-- Redirección opcional -->
+                            <input type="hidden" name="_next" value="https://tusitio.com/gracias.html">
+
+                                <input type="hidden" name="_subject" value="Nueva consulta desde la web">
+                                <input type="hidden" name="_template" value="table">
+                                <input type="hidden" name="_honey" style="display:none">
+
+                            <div class="form-group">
+                                <label class="form-label" data-i18n="form-name">Nombre</label>
+                                <input type="text" name="nombre" data-i18n-placeholder="form-name-ph" class="form-input"
+                                    placeholder="Nombre completo" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" data-i18n="form-email">Email</label>
+                                <input type="email" name="email" data-i18n-placeholder="form-email-ph"
+                                    class="form-input" placeholder="Correo electrónico" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" data-i18n="form-msg">Mensaje</label>
+                                <textarea name="mensaje" class="form-input form-textarea"
+                                    data-i18n-placeholder="form-msg-ph" placeholder="¿En qué podemos ayudarle?" required
+                                    style="min-height: 100px;"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn" data-i18n="form-btn"
+                                style="width: 100%; margin-top: 2rem;">
+                                Enviar Consulta
+                            </button>
+
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Full Width Map -->
+                <div class="contact-map-full">
+                    <iframe src="https://www.google.com/maps?q=Obelisco%20Buenos%20Aires&output=embed" width="100%"
+                        height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+
+                <div class="footer-col">
+                    <h4>VALENZUELA & ASOC.</h4>
+                    <p data-i18n="footer-desc">
+                        Defensa legal de excelencia con un enfoque humano, profesional y estratégico en cada caso.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-i18n="footer-hours-title">HORARIOS</h4>
+                    <p data-i18n="contact-hours-val">Lunes a Viernes: 09:00 - 18:00</p>
+                    <p data-i18n="footer-sat">Sábados: Consultas urgentes</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-i18n="footer-connect">CONECTAR</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i data-lucide="linkedin" size="18"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i data-lucide="twitter" size="18"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i data-lucide="instagram" size="18"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    &copy; 2026 Valenzuela & Asociados.
+                    <span data-i18n="footer-rights">Todos los derechos reservados.</span>
+                </p>
+
+                <div class="footer-legal-links">
+                    <a href="#" data-i18n="footer-privacy">Privacidad</a>
+                    <a href="#" data-i18n="footer-terms">Términos</a>
+                    <a href="#" data-i18n="footer-cookies">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- BOTÓN FLOTANTE WHATSAPP -->
+
+    <a href="https://wa.me/5491155555555" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <script src="src/script.js"></script>
+</body>
+
+</html>
